@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Build & local executable
+build/
+dist/
+*.exe
+
+# Local archives, exports, and logs
+*.pk2
+*.csv
+*.json
+*.tsv
+*.log
+*.bmp
+*.png
+!tests/**/*.json
