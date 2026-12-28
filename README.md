@@ -6,18 +6,6 @@ Yerel, **çevrimdışı** ve **salt okunur** Silkroad Online `Media.pk2` Magic P
 
 ---
 
-## İndir ve Çalıştır (Windows)
-
-1. [Magic-Pop-Oran-Okuyucu-v2.0.zip](https://github.com/Mgunbatti/Magic-Pop/raw/main/Magic-Pop-Oran-Okuyucu-v2.0.zip) dosyasını indir ve bir klasöre çıkar.
-2. `Magic Pop Oran Okuyucu.exe` dosyasını aç. Kurulum gerekmez.
-3. **Media.pk2 seç** düğmesine bas ve kendi Silkroad klasöründeki `Media.pk2` dosyasını seç.
-
-Program dosyayı yalnızca okur, değiştirmez ve internete bağlanmaz. Exe imzalı olmadığı için Windows uyarı gösterebilir. İstersen aşağıdaki gibi kaynak koddan da çalıştırabilirsin.
-
-Oranlar istemci dosyasından okunur, sunucu farklı oran kullanıyor olabilir.
-
----
-
 ## Öne Çıkan Özellikler
 
 ### Geniş PK2 Uyumluluğu
@@ -102,7 +90,5 @@ MagicPopOranOkuyucu/
 ---
 
 ## English Summary
-
-**Download:** get [the zip](https://github.com/Mgunbatti/Magic-Pop/raw/main/Magic-Pop-Oran-Okuyucu-v2.0.zip), extract it, run the exe and choose your own `Media.pk2`. The rates come from the client file; the server may use different ones.
 
 **Magic Pop Oran Okuyucu** is an offline, read-only desktop & CLI analyzer that extracts Magic Pop (`gachaitemset.txt`) drop rates from any Silkroad Online `Media.pk2` archive. It handles multiple Blowfish keys / custom base keys, UTF-16LE/BE (with or without BOM), UTF-8, CP949, and CP1254 text tables, unlisted/missing `itemdata` recovery, Set 3+ gacha pools, 20-column TRSRO/iSRO extra rates, `refgachatreeforclientuidata.txt` visibility checks, two-PK2 comparison, interactive card probability simulation, and Excel-safe CSV/JSON export.
